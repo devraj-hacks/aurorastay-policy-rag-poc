@@ -1,0 +1,24 @@
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Source data and derived indexes
+Data/
+Data.zip
+*.pdf
+*.xlsx
+*.csv
+backend_files/faiss_index/
+backend_files/huggingface/
+
+# Python/Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Local environments
+.venv/
+venv/
